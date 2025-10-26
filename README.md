@@ -6,8 +6,6 @@ Application de la théorie moderne du portefeuille en Python (Modern Portfolio T
 - Mettre en pratique l’**allocation d’actifs** via Python.
 - Générer des visualisations claires (poids optimaux, frontière efficiente).
 
----
-
 ## 2. Univers d’investissement
 | ETF | Type d’actif | Rôle dans le portefeuille |
 |------|---------------|---------------------------|
@@ -19,8 +17,6 @@ Application de la théorie moderne du portefeuille en Python (Modern Portfolio T
 
 Données téléchargées depuis **Yahoo Finance** (`yfinance`), sur les **5 dernières années**.
 
----
-
 ## 3. Méthodologie (correspond aux étapes du code)
 1. Téléchargement des prix journaliers via `yfinance`.  
 2. Calcul des **rendements logarithmiques quotidiens**.  
@@ -29,13 +25,12 @@ Données téléchargées depuis **Yahoo Finance** (`yfinance`), sur les **5 dern
 5. Contraintes :  
    - Somme des poids = 1  
    - Bornes 0–40% (portefeuille long-only)  
-6. Optimisation 1️⃣ : **Maximisation du ratio de Sharpe**.  
-7. Optimisation 2️⃣ : **Variance minimale**.  
-8. Optimisation 3️⃣ : **Rendement cible (8%)**, minimisation du risque.  
+6. Optimisation A : **Maximisation du ratio de Sharpe**.  
+7. Optimisation B : **Variance minimale**.  
+8. Optimisation C : **Rendement cible (8%)**, minimisation du risque.  
 9. Visualisation : **3 graphiques côte à côte** (poids optimaux).  
 10. Tracé de la **frontière efficiente** et comparaison des 3 portefeuilles.
 
----
 ## 4. Résultats (26 octobre 2025)
 
 | Portefeuille | Rendement attendu | Volatilité | Ratio de Sharpe |
@@ -47,8 +42,6 @@ Données téléchargées depuis **Yahoo Finance** (`yfinance`), sur les **5 dern
 > Le portefeuille **Max Sharpe** représente la meilleure performance ajustée du risque, avec une allocation 40 % SPY, 40 % GLD et 20 % VTI.  
 > Ce résultat illustre une gestion multi-actifs équilibrée entre actions, obligations et matières premières, conforme à la logique de diversification prônée dans la gestion d’actifs institutionnelle.
 
----
-
 ## 5. Visualisations
 <p align="center">
   <img src="weights_tripanel.png" width="720"/><br/>
@@ -56,8 +49,6 @@ Données téléchargées depuis **Yahoo Finance** (`yfinance`), sur les **5 dern
   <img src="efficient_frontier.png" width="520"/><br/>
   <em>Frontière efficiente et position des portefeuilles</em>
 </p>
-
----
 
 ## 6. Utilisation
 
