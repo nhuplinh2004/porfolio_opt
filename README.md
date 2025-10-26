@@ -63,22 +63,6 @@ $$
 
 ---
 
-### 📈 Formule du ratio de Sharpe
-
-\[
-S = \frac{E
-
-
-## 4. Résultats (26 octobre 2025)
-
-| Portefeuille | Rendement attendu | Volatilité | Ratio de Sharpe |
-|---------------|-------------------|-------------|------------------|
-| **Max Sharpe** | **15,07 %** | **12,75 %** | **1,03** |
-| Min Variance | 9,01 % | 8,49 % | 0,83 |
-| Cible 8 % | 8,77 % | 9,05 % | 0,75 |
-
----
-
 ## 4. Résultats détaillés (26 octobre 2025)
 
 | Portefeuille | Rendement attendu | Volatilité | Ratio de Sharpe |
